@@ -14,6 +14,11 @@
         "picocolors": "catalog:"
     },
     "description": "Simplify your translation workflow using Worphling. Synchronize translations and automate.",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/technance-foundation/worphling.git",
+        "directory": "packages/worphling"
+    },
     "devDependencies": {
         "@types/lodash-es": "catalog:",
         "@types/minimist": "catalog:",

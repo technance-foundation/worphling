@@ -22,9 +22,9 @@ jobs:
 
         env:
             GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-            NPM_TOKEN: ${{ secrets.NPM_PUBLISH_TOKEN }}
+            # Read-only token for installing private @technance packages; publishing uses trusted publishing (OIDC).
+            NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
             PUSH_TOKEN: ${{ secrets.RELEASE_PUSH_TOKEN }}
-            NODE_AUTH_TOKEN: ${{ secrets.NPM_PUBLISH_TOKEN }}
 
         steps:
             - name: Run automated release
