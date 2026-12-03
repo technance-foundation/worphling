@@ -1,5 +1,11 @@
 # @technance/worphling
 
+## 4.2.1
+
+### Patch Changes
+
+- [#36](https://github.com/technance-foundation/worphling/pull/36) [`3406f43`](https://github.com/technance-foundation/worphling/commit/3406f43084c250a0b4e5bba16d65aa9a5e6bdf1a) Thanks [@inf1nite-lo0p](https://github.com/inf1nite-lo0p)! - Publish through npm trusted publishing (OIDC) and name the source repository in package metadata.
+
 ## 4.2.0
 
 ### Minor Changes
